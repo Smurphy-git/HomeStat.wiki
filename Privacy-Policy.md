@@ -1,5 +1,5 @@
 # HomeStat
-## an iOS app for Apple HomeKit and Hubitat Elevation
+## an iOS app for Apple HomeKit and [Hubitat Elevation](https://hubitat.com)
 
 ### Privacy Policy
 The HomeStat app as a Commercial app. This SERVICE is provided by Joseph Steve Murphy and is intended for use as is. This page is used to inform visitors regarding my policies with the collection, use, and disclosure of Personal Information if anyone decided to use my Service.
